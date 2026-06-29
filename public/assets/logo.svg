@@ -1,0 +1,7 @@
+<svg width="184" height="52" viewBox="0 0 184 52" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NurBaspa logo">
+  <rect width="52" height="52" rx="16" fill="url(#g)"/>
+  <path d="M17 35V17h6.2l9.6 11.4V17H38v18h-5.7l-10-12v12H17Z" fill="white"/>
+  <path d="M45 13.5c-3.4-6-10-9.8-18.1-9.8C15.4 3.7 6 12.8 6 26c0 13 9.2 22.3 22.1 22.3 7.7 0 14.4-3.7 17.9-9.6" stroke="white" stroke-opacity=".38" stroke-width="1.2"/>
+  <text x="66" y="33" fill="#F7FBFF" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="22">NurBaspa</text>
+  <defs><linearGradient id="g" x1="6" y1="6" x2="46" y2="47" gradientUnits="userSpaceOnUse"><stop stop-color="#8FE7FF"/><stop offset=".48" stop-color="#1976FF"/><stop offset="1" stop-color="#16D7C5"/></linearGradient></defs>
+</svg>

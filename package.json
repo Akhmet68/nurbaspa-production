@@ -1,0 +1,20 @@
+{
+  "name": "nurbaspa-production-site",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Production-ready NurBaspa website with online orders, admin panel, pricing calculator and SEO pages.",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "dev": "node server/server.mjs",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean:data": "node -e \"import fs from 'node:fs'; fs.writeFileSync('server/data/orders.json','[]'); fs.rmSync('server/data/uploads',{recursive:true,force:true}); fs.mkdirSync('server/data/uploads',{recursive:true});\""
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

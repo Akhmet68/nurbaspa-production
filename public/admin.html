@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NurBaspa Admin - заявки</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="container">
+      <a class="brand" href="/"><img src="/assets/logo.svg" width="184" height="52" alt="NurBaspa"></a>
+      <div class="admin-token">
+        <label>Admin token<input id="adminToken" type="password" autocomplete="current-password"></label>
+        <button class="button button--primary" id="saveToken" type="button">Сохранить</button>
+      </div>
+    </div>
+  </header>
+  <main class="admin-main">
+    <div class="container">
+      <div class="admin-title">
+        <div><span class="eyebrow"><i></i><span>CRM</span></span><h1>Заявки NurBaspa</h1></div>
+        <button class="button button--ghost" id="refreshOrders" type="button">Обновить</button>
+      </div>
+      <section class="stats" id="stats"></section>
+      <section class="orders-list" id="ordersList"></section>
+      <section class="catalog-editor">
+        <h2>Каталог сайта</h2>
+        <p>Можно редактировать услуги, цены, филиалы и отзывы. После сохранения обновите главную страницу.</p>
+        <textarea id="catalogJson" spellcheck="false"></textarea>
+        <br><br>
+        <button class="button button--primary" id="saveCatalog" type="button">Сохранить каталог</button>
+        <p class="form-status" id="catalogStatus" role="status"></p>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="/assets/admin.js"></script>
+</body>
+</html>
